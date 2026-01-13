@@ -1,0 +1,16 @@
+<header>
+    <app-header></app-header>
+</header>
+<div class="layout-body">
+    <!-- <aside class="siderbar">
+        <app-sidebar></app-sidebar>
+    </aside> -->
+    <main class="content">
+        <p-card [style]="{ width: '100%',height:'100%',overflow: 'hidden' }">
+            <router-outlet></router-outlet>
+        </p-card>
+    </main>
+</div>
+<footer>
+    <app-footer></app-footer>
+</footer>
